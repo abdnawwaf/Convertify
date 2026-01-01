@@ -1,0 +1,57 @@
+:root {
+  --bg-main: #f8fafc;
+  --bg-card: #ffffff;
+  --text-primary: #111827;
+  --text-muted: #6b7280;
+  --border: #d1d5db;
+  --primary: #4f46e5;
+  --accent: #06b6d4;
+
+  --dark-bg-main: #0f172a;
+  --dark-bg-card: #1e293b;
+  --dark-text-primary: #e5e7eb;
+  --dark-text-muted: #94a3b8;
+  --dark-border: #334155;
+  --dark-primary: #6366f1;
+  --dark-accent: #22d3ee;
+}
+
+* { box-sizing: border-box; font-family: system-ui, sans-serif; margin:0; padding:0; }
+
+body { background: var(--bg-main); color: var(--text-primary); transition:0.3s; }
+
+header { display:flex; justify-content:space-between; align-items:center; padding:1rem 2rem; }
+header h1 { font-size:1.8rem; color: var(--primary); cursor:pointer; }
+
+/* Toggle */
+.theme-toggle .switch { position:relative; display:inline-block; width:50px; height:24px; }
+.theme-toggle .switch input { display:none; }
+.theme-toggle .slider { position:absolute; top:0; left:0; right:0; bottom:0; background:#ccc; border-radius:34px; transition:.4s; }
+.theme-toggle .slider:before { position:absolute; content:""; width:18px; height:18px; left:3px; bottom:3px; background:white; border-radius:50%; transition:.4s; }
+.theme-toggle input:checked + .slider { background: var(--primary); }
+.theme-toggle input:checked + .slider:before { transform: translateX(26px); }
+
+/* Main grid */
+main { display:grid; grid-template-columns: repeat(auto-fit, minmax(320px, 1fr)); gap:1.5rem; padding:2rem; }
+
+/* Cards */
+.card { background: var(--bg-card); padding:1.5rem; border-radius:16px; box-shadow:0 0 25px rgba(0,0,0,0.1); transition:0.3s; }
+input, select { width:100%; margin-top:0.6rem; padding:0.6rem; border-radius:8px; border:1px solid var(--border); background:transparent; color:var(--text-primary); transition:0.3s; }
+.disabled { opacity:0.7; text-align:center; }
+.soon { font-weight:bold; color:var(--primary); }
+.muted { color:var(--text-muted); font-size:0.9rem; }
+
+/* Currency full row */
+.card.disabled { grid-column:1 / -1; }
+
+/* Footer */
+footer { padding:1.5rem; text-align:center; }
+footer .socials { display:flex; justify-content:center; gap:1rem; flex-wrap:wrap; }
+.link-favicon { width:24px; height:24px; }
+
+/* Dark theme */
+body.dark { background: var(--dark-bg-main); color: var(--dark-text-primary); }
+body.dark .card { background: var(--dark-bg-card); color: var(--dark-text-primary); border:1px solid var(--dark-border); }
+body.dark header h1 { color: var(--dark-primary); }
+body.dark input, body.dark select { color: var(--dark-text-primary); border:1px solid var(--dark-border); }
+body.dark footer .link-favicon { filter: brightness(1.2); }

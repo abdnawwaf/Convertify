@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Convertify</title>
+
+  <!-- Tab favicon -->
+  <link rel="icon" href="/logo.svg" type="image/svg+">
+
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1 id="logoHeader">Convertify</h1>
+    <div class="theme-toggle">
+      <label class="switch">
+        <input type="checkbox" id="themeCheckbox">
+        <span class="slider"></span>
+      </label>
+    </div>
+  </header>
+
+  <main>
+    <!-- Temperature -->
+    <div class="card">
+      <h2>Temperature</h2>
+      <input type="number" id="tempInput" placeholder="Enter value">
+      <select id="tempFrom">
+        <option value="c">Celsius</option>
+        <option value="f">Fahrenheit</option>
+        <option value="k">Kelvin</option>
+      </select>
+      <select id="tempTo">
+        <option value="f">Fahrenheit</option>
+        <option value="c">Celsius</option>
+        <option value="k">Kelvin</option>
+      </select>
+      <p id="tempResult"></p>
+    </div>
+
+    <!-- Length -->
+    <div class="card">
+      <h2>Length</h2>
+      <input type="number" id="lenInput" placeholder="Enter value">
+      <select id="lenFrom">
+        <option value="m">Meter</option>
+        <option value="km">Kilometer</option>
+        <option value="cm">Centimeter</option>
+        <option value="ft">Feet</option>
+        <option value="in">Inch</option>
+      </select>
+      <select id="lenTo">
+        <option value="km">Kilometer</option>
+        <option value="m">Meter</option>
+        <option value="cm">Centimeter</option>
+        <option value="ft">Feet</option>
+        <option value="in">Inch</option>
+      </select>
+      <p id="lenResult"></p>
+    </div>
+
+    <!-- Weight -->
+    <div class="card">
+      <h2>Weight</h2>
+      <input type="number" id="wtInput" placeholder="Enter value">
+      <select id="wtFrom">
+        <option value="kg">Kilogram</option>
+        <option value="g">Gram</option>
+        <option value="lb">Pound</option>
+      </select>
+      <select id="wtTo">
+        <option value="g">Gram</option>
+        <option value="kg">Kilogram</option>
+        <option value="lb">Pound</option>
+      </select>
+      <p id="wtResult"></p>
+    </div>
+
+    <!-- Currency -->
+    <div class="card disabled">
+      <h2>Currency</h2>
+      <p class="soon">Coming Soon</p>
+      <p class="muted">Instant currency conversion</p>
+      <p class="muted">Stay Tuned</p>
+    </div>
+  </main>
+
+  <footer>
+    <p>© abdnawwaf 2026</p>
+    </div>
+  </footer>
+
+</body>
+</html>
